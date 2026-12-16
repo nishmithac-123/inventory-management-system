@@ -1,0 +1,9 @@
+[
+    {
+        "product_id": "E101",
+        "name": "Laptop",
+        "price": 50000.0,
+        "quantity": 10,
+        "category": "Electronics"
+    }
+]
